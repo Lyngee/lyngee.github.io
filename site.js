@@ -55,8 +55,6 @@
     "methods": "因果推断；面板计量；机器学习；自然语言处理与大语言模型文本测量；模糊集定性比较分析（fsQCA）。",
     "software": "软件工具",
     "published": "已发表",
-    "publishedOnline": "已在线发表",
-    "onlineDate": "2026年11月23日",
     "underReview": "审稿中",
     "viewPaper": "查看论文",
     "journalRanking": "中科院一区 · TOP期刊（2025）",
